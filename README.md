@@ -53,6 +53,7 @@ This repository offers a comprehensive collection of RAG modules, tools, chatbot
 - **[RAGFlow](https://github.com/infiniflow/ragflow)**: A deep document understanding engine to enhance RAG.
 - **[Flowise](https://github.com/FlowiseAI/Flowise)**: A drag-and-drop UI for building customized LLM workflows.
 - **[FireCrawl](https://github.com/mendableai/firecrawl)**: Easily convert entire websites into LLM-ready markdown or structured data with a single API.
+- **[RAG Text Cleaner & Chunker](https://www.aiandia.com/en/applications/nettoyeur-chunker-rag-ia/)**: A browser-based text cleaning and chunk preparation tool for RAG pipelines.
 
 ---
 
